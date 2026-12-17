@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Project docs (excluded per request)
+docs/
+
+# Large raw and intermediate CSV datasets
+data/raw/
+data/*.csv
