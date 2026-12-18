@@ -11,3 +11,6 @@ docs/
 # Large raw and intermediate CSV datasets
 data/raw/
 data/*.csv
+
+# Automation test output folder
+outputs/next_month_test/
